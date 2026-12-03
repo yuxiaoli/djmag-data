@@ -115,5 +115,13 @@
       "url": "https://djmag.com/top100djs/2026/68/joseph-capriati"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_JosephCapriati.jpg.webp?itok=wKSfhyK6"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Awake",
+      "youtube_url": "https://www.youtube.com/watch?v=w54tGAOkhTU",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.drumcode.se/artists/joseph-capriati"
+    }
+  ]
 }

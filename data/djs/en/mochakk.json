@@ -124,5 +124,13 @@
     "title": "Jealous (Extended Mix)",
     "rights_evidence_url": "https://developers.soundcloud.com/docs/oembed",
     "playback_verified_at": "2026-11-23T08:32:03+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Jealous",
+      "youtube_url": "https://www.youtube.com/watch?v=Fx3UY_rm6Lc",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.rockstargames.com/newswire/article/9k574879551ka9/circoloco-records-presents-jealous-from-mochakk"
+    }
+  ]
 }

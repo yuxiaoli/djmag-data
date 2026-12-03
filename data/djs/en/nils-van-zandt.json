@@ -124,5 +124,13 @@
     "title": "33 Max Verstappen",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "33 Max Verstappen",
+      "youtube_url": "https://www.youtube.com/watch?v=n28JWvbs47U",
+      "credited_role": "collaborator",
+      "source_url": "https://spinninrecords.lnk.to/SEVa9nYL"
+    }
+  ]
 }

@@ -110,5 +110,13 @@
       "url": "https://djmag.com/top100djs/2026/85/mosimann"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_Mosimann.jpg.webp?itok=hHlVwKx3"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Save Your Money",
+      "youtube_url": "https://www.youtube.com/watch?v=t1xLFrSXLQA",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.sonymusic.fr/video/mosimann-save-your-money/"
+    }
+  ]
 }

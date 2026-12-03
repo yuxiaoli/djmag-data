@@ -125,5 +125,13 @@
     "title": "The Logical Song",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "The Logical Song",
+      "youtube_url": "https://www.youtube.com/watch?v=KcJEY-w-RII",
+      "credited_role": "collaborator",
+      "source_url": "https://www.klaas-music.de/releases"
+    }
+  ]
 }

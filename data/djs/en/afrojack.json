@@ -151,5 +151,13 @@
     "title": "Take Over Control (feat. Eva Simons) [Radio Edit]",
     "rights_evidence_url": "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Take Over Control (feat. Eva Simons)",
+      "youtube_url": "https://www.youtube.com/watch?v=rVjcLL9WwU8",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.officialcharts.com/songs/afrojack-ft-eva-simons-take-over-control/"
+    }
+  ]
 }

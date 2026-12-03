@@ -139,5 +139,13 @@
     "title": "Good Things Fall Apart",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Good Things Fall Apart",
+      "youtube_url": "https://www.youtube.com/watch?v=XpmeVNxZ-Ks",
+      "credited_role": "collaborator",
+      "source_url": "https://cindermgmt.com/watch-gtfa-official-music-video/"
+    }
+  ]
 }

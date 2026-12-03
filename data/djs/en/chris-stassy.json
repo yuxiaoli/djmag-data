@@ -127,5 +127,13 @@
       "url": "https://djmag.com/top100djs/2026/59/chris-stassy"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_CHRISSTASSY.jpg.webp?itok=2UkMC_I7"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "All Night Long",
+      "youtube_url": "https://www.youtube.com/watch?v=W48lREzsXaI",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.chrisstussy.com/2023/05/25/all-night-long/"
+    }
+  ]
 }

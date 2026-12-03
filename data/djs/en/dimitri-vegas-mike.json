@@ -121,5 +121,13 @@
     "title": "Tremor (Radio Edit)",
     "rights_evidence_url": "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Mammoth (Original Mix)",
+      "youtube_url": "https://www.youtube.com/watch?v=_o-XIryB2gg",
+      "credited_role": "collaborator",
+      "source_url": "https://www.officialcharts.com/songs/dimitri-vegasmoguailike-mike-mammoth/"
+    }
+  ]
 }

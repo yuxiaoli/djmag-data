@@ -127,5 +127,13 @@
       "url": "https://djmag.com/top100djs/2026/84/cloonee"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_Cloonee.jpg.webp?itok=EGPQiaGd"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Sippin' Yak",
+      "youtube_url": "https://www.youtube.com/watch?v=XlmhewjnKcg",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/album/sippin-yak-single/1734824503"
+    }
+  ]
 }

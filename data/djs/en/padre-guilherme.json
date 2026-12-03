@@ -108,5 +108,13 @@
       "url": "https://djmag.com/top100djs/2026/79/padre-guilherme"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_PadreGuilherme.jpg.webp?itok=E2pF6gnU"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "El Grano De Mostaza (Padre Guilherme & KYD3N Remix)",
+      "youtube_url": "https://www.youtube.com/watch?v=0Ytwwek11_s",
+      "credited_role": "remixer",
+      "source_url": "https://www.beatport.com/track/el-grano-de-mostaza/22773816"
+    }
+  ]
 }

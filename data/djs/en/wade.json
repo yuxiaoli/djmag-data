@@ -124,5 +124,13 @@
     "source_url": "https://music.apple.com/us/album/pan-jabi-single/1635735751",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T06:54:19.555Z"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Pan Jabi",
+      "youtube_url": "https://www.youtube.com/watch?v=-XVKHzD7vwM",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/album/pan-jabi-single/1635735751"
+    }
+  ]
 }

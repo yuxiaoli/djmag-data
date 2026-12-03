@@ -125,5 +125,13 @@
     "title": "The Business",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "The Business",
+      "youtube_url": "https://www.youtube.com/watch?v=nCg3ufihKyU",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.officialcharts.com/songs/tiesto-the-business/"
+    }
+  ]
 }

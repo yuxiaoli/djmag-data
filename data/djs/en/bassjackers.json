@@ -141,5 +141,13 @@
     "title": "El Mariachi",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Mush, Mush (Original Mix)",
+      "youtube_url": "https://www.youtube.com/watch?v=os5XQM57J48",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/album/mush-mush-single/1535514643"
+    }
+  ]
 }

@@ -124,5 +124,13 @@
     "title": "Cercle: Deborah de Luca at Château de Chambord (DJ Mix)",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Children (Radio Edit)",
+      "youtube_url": "https://www.youtube.com/watch?v=U4eacX22dSI",
+      "credited_role": "collaborator",
+      "source_url": "https://open.spotify.com/album/4pAD0l5icphM5TC1A4q8Yn"
+    }
+  ]
 }

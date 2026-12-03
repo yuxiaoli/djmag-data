@@ -108,5 +108,13 @@
       "url": "https://djmag.com/top100djs/2026/61/miss-monique"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_MissMonique.jpg.webp?itok=zZFCWjWh"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Concorde",
+      "youtube_url": "https://www.youtube.com/watch?v=4165ZXMUwWQ",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/album/concorde-single/1834455172"
+    }
+  ]
 }

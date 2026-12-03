@@ -132,5 +132,13 @@
     "source_url": "https://music.apple.com/us/album/drugs-from-amsterdam-single/1645283569",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T06:54:19.555Z"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Drugs From Amsterdam",
+      "youtube_url": "https://www.youtube.com/watch?v=juuIhW8V1Xw",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.insomniac.com/music/artists/mau-p/"
+    }
+  ]
 }
