@@ -125,5 +125,13 @@
     "title": "Strobe",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Strobe",
+      "youtube_url": "https://www.youtube.com/watch?v=tKi9Z-f6qX4",
+      "credited_role": "primary_artist",
+      "source_url": "https://open.spotify.com/album/0fUpOEwmryCmi844h9XylP"
+    }
+  ]
 }

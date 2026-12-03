@@ -107,5 +107,13 @@
       "url": "https://djmag.com/top100djs/2026/75/shimza"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_Shimza.jpg.webp?itok=0KyJ-P41"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Eminence",
+      "youtube_url": "https://www.youtube.com/watch?v=ZK3uOFPDfN0",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/album/eminence/1748865016"
+    }
+  ]
 }

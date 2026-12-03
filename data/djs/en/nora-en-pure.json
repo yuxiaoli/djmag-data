@@ -142,5 +142,13 @@
     "source_url": "https://podcasts.apple.com/us/podcast/purified-radio-534/id897935770?i=1000802210849",
     "rights_evidence_url": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
     "playback_verified_at": "2026-11-23T06:54:19.555Z"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Come With Me (Original Mix)",
+      "youtube_url": "https://www.youtube.com/watch?v=cthK03g3VyQ",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.enormoustunes.com/releases-1"
+    }
+  ]
 }

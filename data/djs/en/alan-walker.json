@@ -155,5 +155,13 @@
     "title": "Faded",
     "rights_evidence_url": "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Faded",
+      "youtube_url": "https://www.youtube.com/watch?v=60ItHLz5WEA",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.officialcharts.com/songs/alan-walker-faded/"
+    }
+  ]
 }

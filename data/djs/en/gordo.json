@@ -141,5 +141,13 @@
     "title": "Healing",
     "rights_evidence_url": "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Hombres y Mujeres",
+      "youtube_url": "https://www.youtube.com/watch?v=S5ylZvdLT_A",
+      "credited_role": "collaborator",
+      "source_url": "https://music.apple.com/us/album/hombres-y-mujeres-single/1652790295"
+    }
+  ]
 }

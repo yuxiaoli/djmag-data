@@ -152,5 +152,13 @@
     "title": "Heroes (we could be) [feat. Tove Lo]",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Heroes (We Could Be) (feat. Tove Lo)",
+      "youtube_url": "https://www.youtube.com/watch?v=a7SouU3ECpU",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.universal-music.de/alesso/news/premiere-alesso-praesentiert-sein-video-zu-heroes-we-could-be-feat-tove-lo-230396"
+    }
+  ]
 }

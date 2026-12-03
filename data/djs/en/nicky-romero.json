@@ -132,5 +132,13 @@
     "source_url": "https://podcasts.apple.com/us/podcast/protocol-radio-745/id561124694?i=1000802958156",
     "rights_evidence_url": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
     "playback_verified_at": "2026-11-23T06:54:19.555Z"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Toulouse (Original Mix)",
+      "youtube_url": "https://www.youtube.com/watch?v=3vPIEXhwYdE",
+      "credited_role": "primary_artist",
+      "source_url": "https://www.insomniac.com/music/artists/nicky-romero/"
+    }
+  ]
 }

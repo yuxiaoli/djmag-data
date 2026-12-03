@@ -121,5 +121,13 @@
     "title": "Gam Gam",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Boyz in Paris (with VINAI)",
+      "youtube_url": "https://www.youtube.com/watch?v=Z1Bj-gWAw6Y",
+      "credited_role": "collaborator",
+      "source_url": "https://music.apple.com/us/album/boyz-in-paris-single/1697122786"
+    }
+  ]
 }

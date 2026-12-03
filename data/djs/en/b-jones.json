@@ -121,5 +121,13 @@
       "url": "https://djmag.com/top100djs/2026/74/b-jones"
     },
     "image_url": "https://djmag.com/sites/default/files/styles/djm_23_1005x565/public/top-100-d/abx-g/6/t10026_BJones.jpg.webp?itok=bEWQQx5Z"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Beautiful",
+      "youtube_url": "https://www.youtube.com/watch?v=LYZRZ81_vkY",
+      "credited_role": "collaborator",
+      "source_url": "https://bjonesdj.com/"
+    }
+  ]
 }

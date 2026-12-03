@@ -132,5 +132,13 @@
     "title": "All You Got To Do (Extended Mix)",
     "rights_evidence_url": "https://about.beatport.com/wp-content/uploads/sites/2/2020/12/Beatport-62315-Embeddable-Streaming-Music-Player-0288.pdf",
     "playback_verified_at": "2026-11-23T08:36:10+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "We Control",
+      "youtube_url": "https://www.youtube.com/watch?v=gU-qq1Flsig",
+      "credited_role": "primary_artist",
+      "source_url": "https://drumcode.se/releases/we-control"
+    }
+  ]
 }

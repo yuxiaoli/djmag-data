@@ -132,5 +132,13 @@
     "source_url": "https://soundcloud.com/hardwell/hardwell-on-air-517",
     "rights_evidence_url": "https://developers.soundcloud.com/docs/oembed",
     "playback_verified_at": "2026-11-23T06:54:19.555Z"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Spaceman (Original Mix)",
+      "youtube_url": "https://www.youtube.com/watch?v=n_F9LurYgtg",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/song/1645561145"
+    }
+  ]
 }

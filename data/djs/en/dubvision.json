@@ -124,5 +124,13 @@
     "title": "Turn It Around",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Turn It Around",
+      "youtube_url": "https://www.youtube.com/watch?v=kHBGV0--Yf0",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/album/turn-it-around-single/1411669337"
+    }
+  ]
 }

@@ -124,5 +124,13 @@
     "title": "Dare Me",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Who",
+      "youtube_url": "https://www.youtube.com/watch?v=Pmvjofqe2aI",
+      "credited_role": "collaborator",
+      "source_url": "https://www.youtube.com/watch?v=i7OaDY8gFk8"
+    }
+  ]
 }

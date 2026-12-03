@@ -129,5 +129,13 @@
     "title": "The Project (Q-dance compilation version)",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:32:03+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Trip To Mars (Astronauts)",
+      "youtube_url": "https://www.youtube.com/watch?v=OHacl2rT5Nk",
+      "credited_role": "primary_artist",
+      "source_url": "https://music.apple.com/us/song/1591908333"
+    }
+  ]
 }

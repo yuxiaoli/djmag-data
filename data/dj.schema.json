@@ -233,6 +233,58 @@
         }
       ]
     },
+    "youtube_works": {
+      "type": "array",
+      "description": "Verified official YouTube uploads of original releases, credited collaborations, or official remixes. An empty list records that no qualifying upload was verified.",
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "youtube_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://www\\.youtube\\.com/watch\\?v=[A-Za-z0-9_-]{11}$"
+          },
+          "credited_role": {
+            "enum": [
+              "primary_artist",
+              "collaborator",
+              "remixer"
+            ],
+            "description": "The artist's credited role on the linked version of the work."
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://",
+            "description": "Public artist, rights holder, distributor, or chart source supporting the work and credit."
+          }
+        },
+        "required": [
+          "title",
+          "youtube_url",
+          "credited_role",
+          "source_url"
+        ]
+      },
+      "examples": [
+        [
+          {
+            "title": "Animals",
+            "youtube_url": "https://www.youtube.com/watch?v=gCYcHz2k5x0",
+            "credited_role": "primary_artist",
+            "source_url": "https://martingarrix.com/music/animals/"
+          }
+        ],
+        []
+      ]
+    },
     "updated_at": {
       "type": "string",
       "format": "date-time",

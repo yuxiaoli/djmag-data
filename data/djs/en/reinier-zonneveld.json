@@ -132,5 +132,13 @@
     "title": "Things We Might Have Said",
     "rights_evidence_url": "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed",
     "playback_verified_at": "2026-11-23T08:32:03+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Things We Might Have Said",
+      "youtube_url": "https://www.youtube.com/watch?v=36R9glK2TuY",
+      "credited_role": "collaborator",
+      "source_url": "https://www.armadamusicpublishing.com/roster/reinier-zonneveld"
+    }
+  ]
 }

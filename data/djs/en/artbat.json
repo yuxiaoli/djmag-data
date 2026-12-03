@@ -141,5 +141,13 @@
     "title": "Tibet",
     "rights_evidence_url": "https://artists.apple.com/support/1117-apple-music-marketing-tools",
     "playback_verified_at": "2026-11-23T08:29:43+00:00"
-  }
+  },
+  "youtube_works": [
+    {
+      "title": "Return to Oz (ARTBAT Remix)",
+      "youtube_url": "https://www.youtube.com/watch?v=Lo0ELoepTCM",
+      "credited_role": "remixer",
+      "source_url": "https://music.apple.com/us/album/return-to-oz-artbat-remix-single/1475125055"
+    }
+  ]
 }
