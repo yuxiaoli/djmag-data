@@ -70,6 +70,12 @@
               "format": "uri",
               "pattern": "^https?://"
             },
+            "hosted_url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://",
+              "description": "Verified project-hosted image URL; url remains the upstream image source."
+            },
             "source_url": {
               "type": "string",
               "format": "uri",

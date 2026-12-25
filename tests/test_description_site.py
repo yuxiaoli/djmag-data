@@ -26,6 +26,26 @@ def plain_headings_and_terms(markup):
 
 
 class DescriptionSiteTests(unittest.TestCase):
+ def test_2026_portraits_use_project_hosted_urls(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);self.copy_build_inputs(root)
+   for source in (ROOT/'data/djs/en').glob('*.json'):
+    shutil.copyfile(source,root/'data/djs/en'/source.name)
+   rows=[json.loads(p.read_text(encoding='utf-8')) for p in (root/'data/djs/en').glob('*.json')]
+   portraits={r['id']:r['image'] for r in rows if r['rankings'][-1]['year']==2026}
+   self.assertEqual(len(portraits),100)
+   self.assertEqual(len({i['hosted_url'] for i in portraits.values()}),100)
+   subprocess.run([sys.executable,str(root/'scripts/build_site.py')],check=True,capture_output=True)
+   index=PageTags((root/'site/index.html').read_text(encoding='utf-8'))
+   self.assertEqual({attrs['src'] for tag,attrs in index.tags if tag=='img'}, {i['hosted_url'] for i in portraits.values()})
+   for artist_id,img in portraits.items():
+    self.assertTrue(img['url'].startswith('https://djmag.com/'))
+    self.assertTrue(img['hosted_url'].startswith('https://djmag-images.vectorindex.cloud/2026/'))
+    detail=PageTags((root/f'site/djs/{artist_id}.html').read_text(encoding='utf-8'))
+    self.assertEqual([attrs['src'] for tag,attrs in detail.tags if tag=='img'],[img['hosted_url']])
+    record=json.loads((root/f'site/data/djs/en/{artist_id}.json').read_text(encoding='utf-8'))
+    self.assertEqual(record['image'],img)
+
  def test_render_full_body_escaped_and_keep_internal_provenance(self):
   with tempfile.TemporaryDirectory() as tmp:
    root=Path(tmp);self.copy_build_inputs(root)

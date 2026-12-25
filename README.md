@@ -40,6 +40,6 @@ Half Saints / Vegas Party Menu daily DJ listings should link stable `/djs/<id>.h
 
 ## Attribution
 
-DJ Mag: https://djmag.com/top100djs . Independent project, not affiliated with DJ Mag. Source text and images retain their owners' rights. Images are linked, not copied into the repository. Wikidata CC0 structured facts may later enrich missing fields with provenance; image licensing is separate.
+DJ Mag: https://djmag.com/top100djs . Independent project, not affiliated with DJ Mag. Source text and images retain their owners' rights. The 2026 DJ portraits are served from the dedicated R2 bucket `djmag-images` at `https://djmag-images.vectorindex.cloud/2026/`. Each record retains its original `image.url` and source attribution; `image.hosted_url` is the verified delivery URL used by both catalog cards and detail pages. Image files are not committed to Git. Hosting does not change the source owners' rights or imply that an unrecorded license was granted. If a later enrichment changes the source image, refresh its hosted copy before publishing that edition. Wikidata CC0 structured facts may later enrich missing fields with provenance; image licensing is separate.
 
 Pages workflow is manual-only and Pages uses GitHub Actions. Source publication alone does not trigger deployment or collection.

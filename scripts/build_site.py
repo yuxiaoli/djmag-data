@@ -129,9 +129,10 @@ def artist_photo(artist, chinese_name):
     if not artist['image']:
         return ''
     chinese_alt = f' data-zh-alt="{e(chinese_name)}"' if chinese_name else ''
+    photo_url = artist["image"].get("hosted_url", artist["image"]["url"])
     return (
         '<img loading="lazy" referrerpolicy="no-referrer"'
-        f' src="{e(artist["image"]["url"])}" alt="{e(artist["name"])}"{chinese_alt}>'
+        f' src="{e(photo_url)}" alt="{e(artist["name"])}"{chinese_alt}>'
     )
 
 
